@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* The flavour accent lives in one custom property. The page updates it
+   in JS whenever the flavour changes; Tailwind reads it as `accent`. */
+:root {
+  --accent: #d90429;
+  --bg: #fbfaf8;
+  --ink: #17181c;
+  --muted: #5d6068;
+  --line: #e8e3de;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+input[type="range"],
+input[type="checkbox"] {
+  accent-color: var(--accent);
+}
+
+/* Giant outlined word behind the can in the hero. */
+.giant-text {
+  color: transparent;
+  -webkit-text-stroke: 1.25px
+    color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+/* The showcase panel glows softly once the can has landed in it. */
+.dock-slot.docked {
+  box-shadow: 0 24px 60px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+/* Marquee strip. The track holds the phrase twice so the loop is seamless. */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 26s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+
+.dark {
+  --bg: #121317;  --bg-rgb: 18 19 23;
+  --ink: #f2f3f5; --ink-rgb: 242 243 245;
+  --muted: #a7abb5; --muted-rgb: 167 171 181;
+  --line: #2b2e36; --card: #1e2026;
+}
+.dark .bg-white { background-color: var(--card); } /* cards go dark too */
