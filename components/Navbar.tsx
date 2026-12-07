@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { ThemeToggle } from "./ThemeToggle";
 
 /** Sticky top navigation. Brand name: Changa. */
@@ -11,7 +12,7 @@ export function Navbar() {
     <header className="sticky top-0 z-30 border-b border-line bg-cream/85 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1180px] items-center justify-between gap-4 px-5 py-3.5">
         <div className="font-display text-2xl font-extrabold leading-none tracking-[-0.03em]">
-          CHANGA<span className="text-accent">.</span>
+         <Link href="/" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>  CHANGA<span className="text-accent">.</span> </Link>
         </div>
         <nav className="hidden flex-wrap gap-0.5 md:flex">
           {[
