@@ -26,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <body
         className={`${archivo.variable} ${manrope.variable} bg-cream font-body text-ink antialiased`}
       >

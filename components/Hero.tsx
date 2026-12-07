@@ -58,7 +58,7 @@ export function Hero({ flavor, handle, heroSlotRef, autoSpin, onToggleSpin }: He
             onClick={() => { handle.burst += 1; }}
             className="min-h-11 rounded-[10px] border border-ink bg-ink px-[18px] text-sm font-bold text-cream transition hover:border-accent hover:bg-accent hover:text-white"
           >
-            Release the fizz
+            Release the Changa
           </button>
           <button
             type="button"
@@ -99,7 +99,7 @@ export function Hero({ flavor, handle, heroSlotRef, autoSpin, onToggleSpin }: He
         <div className="absolute right-3.5 top-[84px] z-[2] hidden max-w-[168px] rounded-[14px] border border-line bg-white p-[13px_15px] shadow-soft sm:block">
           <b className="font-display text-[21px] font-bold tracking-[-0.02em]">{flavor.calories}</b>
           <p className="mt-[3px] text-xs leading-[1.45] text-muted">
-            Per can. No sugar, no crash — just {flavor.name} fizz.
+            Per can. No sugar, no crash — just {flavor.name} Changa.
           </p>
         </div>
       </div>
