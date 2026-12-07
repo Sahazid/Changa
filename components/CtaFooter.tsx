@@ -33,7 +33,7 @@ export function CtaFooter({ flavor }: { flavor: Flavor }) {
       <footer className="px-5 pb-11 pt-[30px] text-center text-[13px] leading-[1.7] text-muted">
         CHANGA. — Sparkling {flavor.name}, zero sugar.
         <br />
-        Drag the can, switch flavours, release the fizz.
+        Drag the can, switch flavours, release the Changa.
       </footer>
     </>
   );
